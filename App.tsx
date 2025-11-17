@@ -35,7 +35,7 @@ const useHighLoad = (difficulty: number) => {
 };
 
 function ProfileScreen() {
-  const sectionList = useHighLoad(700);
+  const sectionList = useHighLoad(175);
 
   return (
     <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
@@ -48,7 +48,7 @@ function ProfileScreen() {
 function Tab1Screen1() {
   const navigation = useNavigation();
 
-  const sectionList = useHighLoad(1000);
+  const sectionList = useHighLoad(250);
 
   return (
     <View style={{ marginTop: 100, flex: 1, alignItems: 'center', justifyContent: 'center' }}>
@@ -67,7 +67,7 @@ function Tab1Screen1() {
 function Tab1Screen2() {
   const navigation = useNavigation();
 
-  const sectionList = useHighLoad(3000);
+  const sectionList = useHighLoad(750);
 
   return (
     <View style={{ marginTop: 100, flex: 1, alignItems: 'center', justifyContent: 'center' }}>

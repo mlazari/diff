@@ -70,7 +70,7 @@ function Tab1Screen2() {
   const sectionList = useHighLoad(750);
 
   return (
-    <View style={{ marginTop: 100, flex: 1, alignItems: 'center', justifyContent: 'center' }}>
+    <View style={{ paddingTop: 100, flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: 'gray' }}>
       <Text>Tab1 Screen 2</Text>
       <Button
         title="Go to Profile"
